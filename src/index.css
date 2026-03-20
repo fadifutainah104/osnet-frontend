@@ -1,0 +1,26 @@
+/* Remove all default Vite padding and centering */
+:root {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow-x: hidden; /* Prevents unwanted horizontal scrolling */
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  max-width: none !important; /* Forces Vite to stop limiting the width */
+  text-align: right; /* Aligns everything for Arabic RTL */
+}
+
+* {
+  box-sizing: border-box;
+}
